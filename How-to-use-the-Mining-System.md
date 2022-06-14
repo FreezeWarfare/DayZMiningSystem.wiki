@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Mine with Pickaxe | Smelt Down with Furnace | Crafting Anvil | Results
 -- | -- | -- | --
