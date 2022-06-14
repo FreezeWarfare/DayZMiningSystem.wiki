@@ -14,3 +14,15 @@ Uranium Node | Uranium Ore | Uranium Nugget \| 10x | Uranium bar
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
+
+5x Metal Plate | 5x Wooden Planks | Craft Together | Furnace kit
+-- | -- | -- | --
+5x Iron Nuggets | 3x Wooden Planks | Craft Together | Anvil kit
+
+<!--EndFragment-->
+</body>
+</html>
