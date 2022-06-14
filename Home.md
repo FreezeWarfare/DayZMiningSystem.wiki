@@ -5,3 +5,4 @@ Discord support here: https://discord.gg/MXUwnsXRVw
 * [types_mine.xml](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/types_mine.xml)
 * [cfgeventspawns.xml](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/cfgeventspawns.xml)
 * [event.xml](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/event.xml)
+* [Mine Vanilla Rocks](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/Mine-Vanilla-Rocks.)
