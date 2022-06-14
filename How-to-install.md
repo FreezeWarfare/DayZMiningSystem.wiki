@@ -8,4 +8,4 @@ Head to your "profiles" folder located within root server files.
 Head over to "profiles\FreezeMining\Mining" and look for config.json
 
 Edit the config to your liking they must add up to 100. 
-![](https://imgur.com/a/cCacCH7)
+https://imgur.com/a/cCacCH7
