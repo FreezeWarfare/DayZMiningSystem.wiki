@@ -8,22 +8,4 @@ Head to your "profiles" folder located within root server files.
 Head over to "profiles\FreezeMining\Mining" and look for config.json
 
 Edit the config to your liking they must add up to 100. 
-`
-        {
-            "actionText": "Mine for Gold Ore",
-            "max_mine": -1,
-            "enabledTypes": [
-                "FreezeNode_gold"
-            ],
-            "itemsProbabilities": [
-                {
-                    "item": "Freezestone_gold",
-                    "probability": 70
-                },
-                {
-                    "item": "Stone",
-                    "probability": 30
-                }
-            ]
-        },
-`
+![](https://imgur.com/a/cCacCH7)
