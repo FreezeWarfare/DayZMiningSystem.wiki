@@ -12,3 +12,5 @@ Go into mpmissions\dayzOffline.chernarusplus and look for a file named "cfgecono
 
 Once added make a new folder within mpmissions\dayzOffline.chernarusplus and name it "mine" add types_mine.xml within that folder.
 
+[Example can be found here!](https://github.com/FreezeWarfare/DayZMiningSystem/blob/main/EXAMPLE%20cfgeconomycore.xml)
+
