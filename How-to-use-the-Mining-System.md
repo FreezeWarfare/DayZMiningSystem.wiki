@@ -39,6 +39,18 @@ FreezeGem_FancyColourDiamond | > | FreezeGem_FancyColourDiamond_Cut
 FreezeGem_Aquamarine | > | FreezeGem_Aquamarine_Cut
 FreezeGem_Amber | > | FreezeGem_Amber_Cut
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
+
+1x Stone + 3x Wooden Planks | Craft together | FreezeGrindingStone_kit
+-- | -- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 <!--EndFragment-->
 </body>
 </html>
