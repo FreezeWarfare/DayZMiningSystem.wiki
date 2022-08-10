@@ -26,7 +26,7 @@ Uranium Node | Uranium Ore | Uranium Nugget \| 10x | Uranium bar
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 Mine with Pickaxe | Use Grinding Stone | Results
 -- | -- | --
