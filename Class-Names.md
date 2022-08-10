@@ -72,6 +72,8 @@ FreezeBar_silver | Craft from Nuggets
 FreezeBar_tin | Craft from Nuggets
 FreezeBar_uranium | Craft from Nuggets
 
+![image](https://user-images.githubusercontent.com/24500788/183888514-5e1b02f6-b4bd-4ab2-86e3-834e311d99dd.png)
+
 <!--EndFragment-->
 </body>
 </html>
