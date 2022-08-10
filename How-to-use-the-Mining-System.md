@@ -26,20 +26,18 @@ Uranium Node | Uranium Ore | Uranium Nugget \| 10x | Uranium bar
 
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
-How to use the Mining System (Gems)
---
-
-Mine with Pickaxe | Use Grinding Stone | Results |  
-FreezeGem_Amethyst | > | FreezeGem_Amethyst_Cut |  
-FreezeGem_Jade | > | FreezeGem_Jade_Cut |  
-FreezeGem_Turquoise | > | FreezeGem_Turquoise_Cut |  
-FreezeGem_Ruby | > | FreezeGem_Ruby_Cut |  
-FreezeGem_Iolite | > | FreezeGem_Iolite_Cut |  
-FreezeGem_FancyColourDiamond | > | FreezeGem_FancyColourDiamond_Cut |  
-FreezeGem_Aquamarine | > | FreezeGem_Aquamarine_Cut |  
-FreezeGem_Amber | > | FreezeGem_Amber_Cut |  
+Mine with Pickaxe | Use Grinding Stone | Results
+-- | -- | --
+FreezeGem_Amethyst | > | FreezeGem_Amethyst_Cut
+FreezeGem_Jade | > | FreezeGem_Jade_Cut
+FreezeGem_Turquoise | > | FreezeGem_Turquoise_Cut
+FreezeGem_Ruby | > | FreezeGem_Ruby_Cut
+FreezeGem_Iolite | > | FreezeGem_Iolite_Cut
+FreezeGem_FancyColourDiamond | > | FreezeGem_FancyColourDiamond_Cut
+FreezeGem_Aquamarine | > | FreezeGem_Aquamarine_Cut
+FreezeGem_Amber | > | FreezeGem_Amber_Cut
 
 <!--EndFragment-->
 </body>
