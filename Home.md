@@ -8,3 +8,4 @@ Discord support here: https://discord.gg/MXUwnsXRVw
 * [Mine Vanilla Rocks](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/Mine-Vanilla-Rocks.)
 * [How to use the Mining System](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/How-to-use-the-Mining-System)
 * [Class Names](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/Class-Names)
+* [Failed to spawn the requested amount | Fix](https://github.com/FreezeWarfare/DayZMiningSystem/wiki/"Failed-to-spawn-the-requested-amount"-Fix)
