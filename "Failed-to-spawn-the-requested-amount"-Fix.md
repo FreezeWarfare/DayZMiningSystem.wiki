@@ -6,4 +6,6 @@ By default it's set to 50 to change this open up miningsystem_events.xml
 
 Line 10:
 
-`<distanceradius>50</distanceradius>` and it to what you want if you have spawns next to each other change it to 5 `<distanceradius>5</distanceradius>`
+`<distanceradius>50</distanceradius>` 
+and it to what you want if you have spawns next to each other change it to 5
+ `<distanceradius>5</distanceradius>`
